@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" role="img" aria-labelledby="title desc">
+<title id="title">Bao Nguyen — Software Engineering Student @ PTIT — Backend &amp; AI Developer</title>
+<desc id="desc">Dracula banner with enlarged animated purple gradient background, gentle animated waves, and looping typing animation.</desc>
+<defs>
+  <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#5B587A">
+      <animate attributeName="stop-color" values="#5B587A;#6A6091;#5B587A" dur="10s" repeatCount="indefinite"/>
+    </stop>
+    <stop offset="50%" stop-color="#7B6CA8">
+      <animate attributeName="offset" values="0.50;0.35;0.65;0.50" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="stop-color" values="#7B6CA8;#8C77BD;#7B6CA8" dur="10s" repeatCount="indefinite"/>
+    </stop>
+    <stop offset="100%" stop-color="#B08AE0">
+      <animate attributeName="stop-color" values="#B08AE0;#C49AFF;#B08AE0" dur="10s" repeatCount="indefinite"/>
+    </stop>
+  </linearGradient>
+</defs>
+<rect x="0" y="0" width="1000" height="200" fill="url(#bg)"/>
+<g transform="translate(0 -200) scale(1 2)">
+<path d="M0 150Q180 162 360 158T720 148T1000 156V200H0Z" fill="#8D7AB9" opacity="0.38">
+  <animate attributeName="d" values="M0 150Q180 162 360 158T720 148T1000 156V200H0Z;M0 156Q180 145 360 151T720 161T1000 150V200H0Z;M0 150Q180 162 360 158T720 148T1000 156V200H0Z" dur="7s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+</path>
+<path d="M0 168Q220 178 500 166T1000 172V200H0Z" fill="#A184D5" opacity="0.32">
+  <animate attributeName="d" values="M0 168Q220 178 500 166T1000 172V200H0Z;M0 174Q220 160 500 176T1000 164V200H0Z;M0 168Q220 178 500 166T1000 172V200H0Z" dur="6.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+</path>
+<path d="M0 182Q250 188 500 182T1000 186V200H0Z" fill="#BD93F9" opacity="0.88">
+  <animate attributeName="d" values="M0 182Q250 188 500 182T1000 186V200H0Z;M0 186Q250 178 500 188T1000 180V200H0Z;M0 182Q250 188 500 182T1000 186V200H0Z" dur="5.4s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+</path>
+</g>
+<defs><clipPath id="clip0"><rect x="401.00" y="25" width="0" height="75">
+  <animate attributeName="width" values="0.00;19.80;39.60;59.40;79.20;99.00;118.80;138.60;158.40;178.20;198.00;178.20;158.40;138.60;118.80;99.00;79.20;59.40;39.60;19.80;0.00;0.00;0.00" keyTimes="0;0.0052;0.0104;0.0156;0.0208;0.026;0.0312;0.0364;0.0416;0.0468;0.052;0.24566667;0.248;0.25033333;0.25266667;0.255;0.25733333;0.25966667;0.262;0.26433333;0.26666667;0.27333333;1" calcMode="discrete" dur="15s" repeatCount="indefinite"/>
+</rect></clipPath></defs>
+<g opacity="1">
+  <animate attributeName="opacity" values="1;0;0" keyTimes="0;0.27333333;1" calcMode="discrete" dur="15s" repeatCount="indefinite"/>
+  <text x="401.00" y="71" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="33" font-weight="700" fill="#F8F8F2" stroke="#514269" stroke-width="0.8" paint-order="stroke fill" textLength="198.00" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip0)">Bao Nguyen</text>
+  <rect x="403.06" y="42" width="3" height="36" rx="1" fill="#FF79C6">
+    <animate attributeName="x" values="403.06;422.86;442.66;462.46;482.26;502.06;521.86;541.66;561.46;581.26;601.06;581.26;561.46;541.66;521.86;502.06;482.26;462.46;442.66;422.86;403.06;403.06;403.06" keyTimes="0;0.0052;0.0104;0.0156;0.0208;0.026;0.0312;0.0364;0.0416;0.0468;0.052;0.24566667;0.248;0.25033333;0.25266667;0.255;0.25733333;0.25966667;0.262;0.26433333;0.26666667;0.27333333;1" calcMode="discrete" dur="15s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" calcMode="discrete" dur="0.9s" repeatCount="indefinite"/>
+  </rect>
+</g>
+<defs><clipPath id="clip1"><rect x="153.50" y="25" width="0" height="75">
+  <animate attributeName="width" values="0.00;0.00;19.80;39.60;59.40;79.20;99.00;118.80;138.60;158.40;178.20;198.00;217.80;237.60;257.40;277.20;297.00;316.80;336.60;356.40;376.20;396.00;415.80;435.60;455.40;475.20;495.00;514.80;534.60;554.40;574.20;594.00;613.80;633.60;653.40;673.20;693.00;673.20;653.40;633.60;613.80;594.00;574.20;554.40;534.60;514.80;495.00;475.20;455.40;435.60;415.80;396.00;376.20;356.40;336.60;316.80;297.00;277.20;257.40;237.60;217.80;198.00;178.20;158.40;138.60;118.80;99.00;79.20;59.40;39.60;19.80;0.00;0.00;0.00" keyTimes="0;0.27333333;0.27853333;0.28373333;0.28893333;0.29413333;0.29933333;0.30453333;0.30973333;0.31493333;0.32013333;0.32533333;0.33053333;0.33573333;0.34093333;0.34613333;0.35133333;0.35653333;0.36173333;0.36693333;0.37213333;0.37733333;0.38253333;0.38773333;0.39293333;0.39813333;0.40333333;0.40853333;0.41373333;0.41893333;0.42413333;0.42933333;0.43453333;0.43973333;0.44493333;0.45013333;0.45533333;0.574;0.57633333;0.57866667;0.581;0.58333333;0.58566667;0.588;0.59033333;0.59266667;0.595;0.59733333;0.59966667;0.602;0.60433333;0.60666667;0.609;0.61133333;0.61366667;0.616;0.61833333;0.62066667;0.623;0.62533333;0.62766667;0.63;0.63233333;0.63466667;0.637;0.63933333;0.64166667;0.644;0.64633333;0.64866667;0.651;0.65333333;0.66;1" calcMode="discrete" dur="15s" repeatCount="indefinite"/>
+</rect></clipPath></defs>
+<g opacity="0">
+  <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.27333333;0.66;1" calcMode="discrete" dur="15s" repeatCount="indefinite"/>
+  <text x="153.50" y="71" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="33" font-weight="700" fill="#F8F8F2" stroke="#514269" stroke-width="0.8" paint-order="stroke fill" textLength="693.00" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip1)">Software Engineering Student @ PTIT</text>
+  <rect x="155.56" y="42" width="3" height="36" rx="1" fill="#FF79C6">
+    <animate attributeName="x" values="155.56;155.56;175.36;195.16;214.96;234.76;254.56;274.36;294.16;313.96;333.76;353.56;373.36;393.16;412.96;432.76;452.56;472.36;492.16;511.96;531.76;551.56;571.36;591.16;610.96;630.76;650.56;670.36;690.16;709.96;729.76;749.56;769.36;789.16;808.96;828.76;848.56;828.76;808.96;789.16;769.36;749.56;729.76;709.96;690.16;670.36;650.56;630.76;610.96;591.16;571.36;551.56;531.76;511.96;492.16;472.36;452.56;432.76;412.96;393.16;373.36;353.56;333.76;313.96;294.16;274.36;254.56;234.76;214.96;195.16;175.36;155.56;155.56;155.56" keyTimes="0;0.27333333;0.27853333;0.28373333;0.28893333;0.29413333;0.29933333;0.30453333;0.30973333;0.31493333;0.32013333;0.32533333;0.33053333;0.33573333;0.34093333;0.34613333;0.35133333;0.35653333;0.36173333;0.36693333;0.37213333;0.37733333;0.38253333;0.38773333;0.39293333;0.39813333;0.40333333;0.40853333;0.41373333;0.41893333;0.42413333;0.42933333;0.43453333;0.43973333;0.44493333;0.45013333;0.45533333;0.574;0.57633333;0.57866667;0.581;0.58333333;0.58566667;0.588;0.59033333;0.59266667;0.595;0.59733333;0.59966667;0.602;0.60433333;0.60666667;0.609;0.61133333;0.61366667;0.616;0.61833333;0.62066667;0.623;0.62533333;0.62766667;0.63;0.63233333;0.63466667;0.637;0.63933333;0.64166667;0.644;0.64633333;0.64866667;0.651;0.65333333;0.66;1" calcMode="discrete" dur="15s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" calcMode="discrete" dur="0.9s" repeatCount="indefinite"/>
+  </rect>
+</g>
+<defs><clipPath id="clip2"><rect x="282.20" y="25" width="0" height="75">
+  <animate attributeName="width" values="0.00;0.00;19.80;39.60;59.40;79.20;99.00;118.80;138.60;158.40;178.20;198.00;217.80;237.60;257.40;277.20;297.00;316.80;336.60;356.40;376.20;396.00;415.80;435.60;415.80;396.00;376.20;356.40;336.60;316.80;297.00;277.20;257.40;237.60;217.80;198.00;178.20;158.40;138.60;118.80;99.00;79.20;59.40;39.60;19.80;0.00;0.00" keyTimes="0;0.66;0.6652;0.6704;0.6756;0.6808;0.686;0.6912;0.6964;0.7016;0.7068;0.712;0.7172;0.7224;0.7276;0.7328;0.738;0.7432;0.7484;0.7536;0.7588;0.764;0.7692;0.7744;0.94433333;0.94666667;0.949;0.95133333;0.95366667;0.956;0.95833333;0.96066667;0.963;0.96533333;0.96766667;0.97;0.97233333;0.97466667;0.977;0.97933333;0.98166667;0.984;0.98633333;0.98866667;0.991;0.99333333;1" calcMode="discrete" dur="15s" repeatCount="indefinite"/>
+</rect></clipPath></defs>
+<g opacity="0">
+  <animate attributeName="opacity" values="0;1;1" keyTimes="0;0.66;1" calcMode="discrete" dur="15s" repeatCount="indefinite"/>
+  <text x="282.20" y="71" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="33" font-weight="700" fill="#F8F8F2" stroke="#514269" stroke-width="0.8" paint-order="stroke fill" textLength="435.60" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip2)">Backend &amp; AI Developer</text>
+  <rect x="284.26" y="42" width="3" height="36" rx="1" fill="#FF79C6">
+    <animate attributeName="x" values="284.26;284.26;304.06;323.86;343.66;363.46;383.26;403.06;422.86;442.66;462.46;482.26;502.06;521.86;541.66;561.46;581.26;601.06;620.86;640.66;660.46;680.26;700.06;719.86;700.06;680.26;660.46;640.66;620.86;601.06;581.26;561.46;541.66;521.86;502.06;482.26;462.46;442.66;422.86;403.06;383.26;363.46;343.66;323.86;304.06;284.26;284.26" keyTimes="0;0.66;0.6652;0.6704;0.6756;0.6808;0.686;0.6912;0.6964;0.7016;0.7068;0.712;0.7172;0.7224;0.7276;0.7328;0.738;0.7432;0.7484;0.7536;0.7588;0.764;0.7692;0.7744;0.94433333;0.94666667;0.949;0.95133333;0.95366667;0.956;0.95833333;0.96066667;0.963;0.96533333;0.96766667;0.97;0.97233333;0.97466667;0.977;0.97933333;0.98166667;0.984;0.98633333;0.98866667;0.991;0.99333333;1" calcMode="discrete" dur="15s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" calcMode="discrete" dur="0.9s" repeatCount="indefinite"/>
+  </rect>
+</g>
+</svg>

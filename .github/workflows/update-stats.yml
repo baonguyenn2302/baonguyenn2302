@@ -1,0 +1,100 @@
+name: Update GitHub Analytics
+
+on:
+  schedule:
+    - cron: '15 */4 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/update-stats.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-analytics-${{ github.repository }}
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v6
+
+      - name: Prepare temporary output
+        run: mkdir -p .stats-next
+
+      # Use the original GitHub Readme Stats renderer (v1) to retain V16 styling.
+      - name: Generate GitHub Stats
+        uses: stats-organization/github-readme-stats-action@v1
+        with:
+          card: stats
+          options: 'username=baonguyenn2302&show_icons=true&theme=dracula&hide_border=true&rank_icon=github'
+          path: .stats-next/stats.svg
+          token: ${{ secrets.PROFILE_STATS_TOKEN || github.token }}
+
+      - name: Generate Most Used Languages
+        uses: stats-organization/github-readme-stats-action@v1
+        with:
+          card: top-langs
+          options: 'username=baonguyenn2302&layout=compact&theme=dracula&hide_border=true&langs_count=8'
+          path: .stats-next/languages.svg
+          token: ${{ secrets.PROFILE_STATS_TOKEN || github.token }}
+
+      - name: Generate GitHub Streak
+        uses: DenverCoder1/github-readme-streak-stats@v1.8.2
+        with:
+          options: 'user=baonguyenn2302&theme=dracula&hide_border=true'
+          path: .stats-next/streak.svg
+          token: ${{ secrets.PROFILE_STATS_TOKEN || github.token }}
+
+      # No tracked files are changed unless all three new cards pass validation.
+      - name: Validate all generated cards
+        run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          import re
+          import xml.etree.ElementTree as ET
+
+          expected = {
+              "stats.svg": ("total stars", "total commits", "total prs"),
+              "languages.svg": ("most used languages",),
+              "streak.svg": ("total contributions", "current streak", "longest streak"),
+          }
+          errors = ("something went wrong", "could not fetch", "rate limit exceeded",
+                    "deployment_paused", "service_unavailable", "please try again later",
+                    "awaiting first update", "error fetching", "bad credentials")
+          for name, markers in expected.items():
+              path = Path(".stats-next") / name
+              root = ET.parse(path).getroot()
+              if root.tag != "{http://www.w3.org/2000/svg}svg":
+                  raise SystemExit(f"Not an SVG: {name}")
+              # Ignore comments and CSS: inspect actual SVG text and metadata.
+              text = " ".join(" ".join(el.itertext()) for el in root.iter()
+                              if el.tag.rsplit("}", 1)[-1] in {"text", "title", "desc"})
+              text = re.sub(r"\s+", " ", text).casefold()
+              if any(error in text for error in errors):
+                  raise SystemExit(f"Upstream error card: {name}")
+              if not all(marker in text for marker in markers):
+                  raise SystemExit(f"Missing expected card content: {name}")
+              print(f"Valid: {name}")
+          PYCODE
+
+      - name: Publish validated cards
+        run: |
+          set -euo pipefail
+          mkdir -p stats
+          cp .stats-next/stats.svg .stats-next/languages.svg .stats-next/streak.svg stats/
+          git add -- stats/stats.svg stats/languages.svg stats/streak.svg
+          if git diff --cached --quiet; then
+            echo "No changes to analytics cards."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: update GitHub analytics'
+          git pull --rebase
+          git push
